@@ -1,0 +1,56 @@
+/* Centrar todo en la pantalla y poner un fondo suave */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estilo de la tarjeta */
+.tarjeta {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Suaviza la animación */
+}
+
+/* Efecto al pasar el mouse por encima de la tarjeta */
+.tarjeta:hover {
+    transform: translateY(-10px); /* La tarjeta "flota" hacia arriba */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15); /* La sombra crece */
+}
+
+/* Estilo del título */
+.tarjeta h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+/* Estilo del texto */
+.tarjeta p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Estilo del botón */
+.boton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por encima del botón */
+.boton:hover {
+    background-color: #0056b3; /* Cambia a un azul más oscuro */
+}
